@@ -1,0 +1,2 @@
+# CGPA_Calculator
+CGPA Calculator is a simple, user-friendly tool that calculates a student's Cumulative Grade Point Average from semester-wise SGPA and credits. It uses the credit-weighted formula CGPA = Σ(SGPA × credits) ÷ Σ(credits), validates the inputs, and also shows an approximate percentage. The project has a C program for the console and a responsive web interface that works on phones and computers
